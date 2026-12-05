@@ -18,12 +18,12 @@
       "seconds": 346214
     },
     {
-      "name": "3b0",
-      "seconds": 287231
+      "name": "cholimba",
+      "seconds": 294041
     },
     {
-      "name": "cholimba",
-      "seconds": 286260
+      "name": "3b0",
+      "seconds": 287231
     },
     {
       "name": "Tsingtao05",
@@ -110,6 +110,6 @@
       "seconds": 12054
     }
   ],
-  "updatedAt": "2026-12-04T18:20:13.626126202Z",
+  "updatedAt": "2026-12-05T01:03:28.722076484Z",
   "afkTimeoutSeconds": 300
 }

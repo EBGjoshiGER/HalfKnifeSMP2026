@@ -35,7 +35,7 @@
     },
     {
       "name": "DerTemporini",
-      "seconds": 239001
+      "seconds": 239110
     },
     {
       "name": "Moeewe",
@@ -110,6 +110,6 @@
       "seconds": 12054
     }
   ],
-  "updatedAt": "2026-12-06T13:20:04.350191807Z",
+  "updatedAt": "2026-12-06T21:19:10.350150206Z",
   "afkTimeoutSeconds": 300
 }
